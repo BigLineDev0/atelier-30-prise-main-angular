@@ -1,12 +1,18 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CardIdee } from './card-idee/card-idee';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [CardIdee],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
+
+// Parent - intelligent, possède les données
 export class App {
-  protected readonly title = signal('sunu-idees-angular');
+  idees = [
+    {id: 1, titre: "Application mobile", description: "Créer une app éducative"},
+    {id: 2, titre: "Plateforme e-learning", description: "Cours en ligne"},
+    {id: 3,titre: "Gestion bibliothèque",description: "Suivi des emprunts"},
+  ]
 }

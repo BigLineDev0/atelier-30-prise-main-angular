@@ -1,0 +1,13 @@
+<div class="card">
+  <div class="card-header">
+    <!-- <span class="badge">#{{ id }}</span> -->
+    <span class="votes-count">{{ vote }} votes</span>
+  </div>
+
+  <h2 class="card-titre">{{ titre }}</h2>
+  <p class="card-description">{{ description }}</p>
+
+  <button class="btn-voter" (click)="voter()">
+    Voter
+  </button>
+</div>
